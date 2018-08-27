@@ -1,1 +1,5 @@
-<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/ICP1/Documentation/HTMLtask1_repository_creation.png"/>
+<h1 align="center">ICP 1</h1>
+<b><h4>LearntInClass:</h4></b>
+- GitHub Installation and Setup<br>
+- WebStorm Installation and Setup<br>
+- Lecture on HTML,CSS
