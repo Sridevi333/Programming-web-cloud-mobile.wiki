@@ -5,4 +5,8 @@
 
 <b><h4>Responsive Web Design:</h4></b> Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, or enlarge, a website that makes web pages render well on a variety of devices and window or screen sizes.
 <br>
-<b><h4>JavaScript:</h4></b> is a high-level, interpreted programming language. This is used to add dynamic behavior, store information, and handle requests and responses on a website.
+<b><h4>JavaScript:</h4></b> is a high-level, interpreted programming language. This is used to add dynamic behavior, store information, and handle requests and responses on a website. It can also change HTML content, attribute, style of any element.
+<br>
+<b><h4>InClass Programming</h4></b>
+<h4>1. Rock-Paper-Scissors Task</h4> Build the game of rock paper scissors using JavaScript. <br>
+Rock–paper–scissors is a hand game usually played between two people, in which each player simultaneously forms one of three shapes with an outstretched hand. These shapes are "rock" (a closed fist), "paper" (a flat hand), and "scissors" (a fist with the index finger and middle finger extended, forming a V). "Scissors" is identical to the two-fingered V sign except that it is pointed horizontally instead of being held upright in the air. A simultaneous, zero-sum game, it has only two possible outcomes: a draw, or a win for one player and a loss for the other.<br>
