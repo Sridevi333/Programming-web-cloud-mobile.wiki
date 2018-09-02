@@ -16,6 +16,9 @@ Rock–paper–scissors is a hand game usually played between two people, in whi
 <img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/ICP2/Documentation/Task1%20output2.png"/>
 <br>
 <h4>2. RWD Task.Create a page which looks similar to the given mockup. </h4></b>
+<br>
+<p>TODO instructions: The page should be responsive and check its responsiveness as the screen size decreases. Change the existing font style. Make the page as close as possible to the mockup by using your own images</p>
+<br>
 Below are the screenshots of outputs.<br>
 <img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/ICP2/Documentation/RWD%20output1.png"/>
 <br>
