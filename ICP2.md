@@ -15,3 +15,8 @@ Rock–paper–scissors is a hand game usually played between two people, in whi
 <br><br>
 <img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/ICP2/Documentation/Task1%20output2.png"/>
 <br>
+<h4>2. RWD Task.Create a page which looks similar to the given mockup. </h4></b>
+Below are the screenshots of outputs.<br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/ICP2/Documentation/RWD%20output1.png"/>
+<br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/ICP2/Documentation/RWD%20output2.png"/>
