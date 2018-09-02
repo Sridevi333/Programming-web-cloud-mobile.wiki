@@ -10,3 +10,8 @@
 <b><h4>InClass Programming</h4></b>
 <h4>1. Rock-Paper-Scissors Task. Build the game of rock paper scissors using JavaScript.</h4> <br>
 Rock–paper–scissors is a hand game usually played between two people, in which each player simultaneously forms one of three shapes with an outstretched hand. These shapes are "rock" (a closed fist), "paper" (a flat hand), and "scissors" (a fist with the index finger and middle finger extended, forming a V). "Scissors" is identical to the two-fingered V sign except that it is pointed horizontally instead of being held upright in the air. A simultaneous, zero-sum game, it has only two possible outcomes: a draw, or a win for one player and a loss for the other.<br>
+<h4> The Rock-Paper-Scissors game is build by using the dynamic behavior of handling requests and responses. Below are the screenshots of outputs.
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/ICP2/Documentation/Task1%20output1.png"/>
+<br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/ICP2/Documentation/Task1%20output2.png"/>
+<br>
