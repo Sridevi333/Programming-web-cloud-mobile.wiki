@@ -1,0 +1,29 @@
+<h1 align="center">Lab Assignment 1</h1>
+<b><h4>Introduction:</h4></b>
+
+<h4>Home Page:</h4>
+Below is the screenshot of the home page of our e-commerce web application. It contains different categories for shopping, users can select the respective category and can navigate to the product details page. <br><br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/home%20page.png"/>
+<br>
+<h4>Login and Registration Pages:</h4>
+
+The home page also contains the option to login into the user account by clicking the Login/Registration button. On clicking the login button users are redirected to login page where users should provide username and password.
+<br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/login%20Page.png"/><br><br>
+We implemented the validations for the login page. If the users try to login without providing all the details, a popup error message is displayed to the user.
+<br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/login_validations.png"/>
+<br>
+In case if the user is a new user they can register to the site by clicking on the registration button. Users should provide all the details in order to complete the registeration process.<br><br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/Registration%20Page.png"/>
+<br><br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/Registration_validations.png"/><br>
+In home page if users select the particular category they are redirected to the products details page where users can select the items.
+<br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/categories.png"/>
+<br><br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/ProductDetails%20Page.png"/>
+<br><br>
+In home page users can view the recent orders by clicking on myAccount button and selecting the MyOrders option from the drop down. Below is the screenshot.
+<br>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/Orders%20Page.png"/>
