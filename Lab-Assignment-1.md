@@ -1,6 +1,20 @@
 <h1 align="center">Lab Assignment 1</h1>
 <b><h4>Introduction:</h4></b>
-
+<p>This Lab assignment deals with the the basic web technologies HTML,CSS ,JavaScript with responsive web design(RWD) .In this lab assignment it primarily focuses on the basic topics of Web Programming .</p>
+<b><h4>Objectives:</h4></b>
+<p>To code for the 4 questions by implementing the below concepts.</p>
+<br>
+<ol>
+<li>HTML CSS, JavaScript  </li>
+<li>AJAX </li>
+<li>Responsive web design</li>
+</ol>
+<b><h4>Approaches /Methods:</h4></b>
+<p>Using HTML 5, CSS 3, JavaScript and Web Strom</p>
+<b><h4>Workflow &Datasets/Parameters and Evaluation:</h4></b>
+<p>The below each question will follow different approaches to solve. Coding is done to perform the evaluation of each individual snippet to build an e commerce website which is responsive</p>
+<b><h4>Question 1:</h4></b>
+<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/Question.PNG"/><br><br>
 <h4>Home Page:</h4>
 Below is the screenshot of the home page of our e-commerce web application. It contains different categories for shopping, users can select the respective category and can navigate to the product details page. <br><br>
 <img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%201/Document/home%20page.png"/>
