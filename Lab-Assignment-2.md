@@ -47,6 +47,6 @@ Below is the sample response for the search keyword “love” that contains the
 As stated the above workflow with certain set of parameters is followed in solving the execution by implementing the core and basic concepts of the web programming.<br>
 Source code link: https://github.com/Sridevi333/Programming-web-cloud-mobile/tree/master/Assignments/Assignment%202
 <br>
-Video Link: <a href="https://youtu.be/WsJozIqWLb8"></a>
+Video Link: <a href="https://youtu.be/WsJozIqWLb8"/>
 <br>Wiki Link:
 https://github.com/Sridevi333/Programming-web-cloud-mobile/wiki/Lab-Assignment-2
