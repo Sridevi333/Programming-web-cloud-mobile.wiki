@@ -44,9 +44,9 @@ Below is the sample response for the search keyword “love” that contains the
 <img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%202/Documentation/Youtube-3.png"/>
 <br><br>
 <h4>Conclusion:</h4>
-As stated the above workflow with certain set of parameters is followed in solving the execution by implementing the core and basic concepts of the web programming.<br>
-Source code link: https://github.com/Sridevi333/Programming-web-cloud-mobile/tree/master/Assignments/Assignment%202
-<br>
+As stated the above workflow with certain set of parameters is followed in solving the execution by implementing the core and basic concepts of the web programming.<br><br>
+<a href="https://github.com/Sridevi333/Programming-web-cloud-mobile/tree/master/Assignments/Assignment%202">Source code link</a>
+<br><br>
 <a href="https://youtu.be/WsJozIqWLb8">Video Link</a>
-<br>Wiki Link:
-https://github.com/Sridevi333/Programming-web-cloud-mobile/wiki/Lab-Assignment-2
+<br><br>
+<a href="https://github.com/Sridevi333/Programming-web-cloud-mobile/wiki/Lab-Assignment-2">Wiki Link</a>
