@@ -50,6 +50,9 @@ And also include the Social login -Facebook
 <h4>Register Screen</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/5.png"/>
 <br><br>
+<h4>Facebook Login</h4>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/2.png"/>
+<br><br>
 <h4>Login Activity Via Facebook</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/3.png"/>
 <br><br>
