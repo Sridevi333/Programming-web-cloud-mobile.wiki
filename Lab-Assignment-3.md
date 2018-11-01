@@ -16,45 +16,47 @@ To code for the 2 questions by implementing the below concepts.<br>
 <b><h4>Workflow &Datasets/Parameters and Evaluation:</h4></b>
 <p>The below each question will follow different approaches to solve. Coding is done to perform the evaluation of each individual snippet to build a web app that populates the Twitter Friend List by using the visualization with D3 and the android app is developed to enable the social login to the app.</p>
 <b><h4>1. Getting Friend List (Twitter API)</h4></b>
-<img src=""/>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Question%201.PNG"/>
 <br><br>
-<br>
+<h4>Solution</h4>
 <p>Below is the Single Page developed with the Angular JS ,Express Js .Created the server to listen the client request .Access the token from the Twitter and generated the tokens related to the API from running the express js .Once the server starts listening the request data will be populated through a json object and the object is redirected to the D3 to visualize </p>.<br><br>
 <p>Below screen shots are related to the tasks that performed to develop the above requirement.</p>
-<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%202/Documentation/Tic%20Tac%20Toe%20-1.png"/>
-<br><br>
-After a player marks a box a message will be displayed about the next player turn to make a move.
-<br><br>
-<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%202/Documentation/Tic%20Tac%20Toe%20-2.png"/>
-<br><br>
-<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%202/Documentation/Tic%20Tac%20Toe%20-3.png"/>
-<br><br>
-If a player succeeds in marking the three of the boxes in a vertical, horizontal or diagonal row then a message will be displayed saying respected player wins.
-<br><br>
-<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%202/Documentation/Tic%20Tac%20Toe%20-4.png"/>
-<br><br>
-<b><h4>2. Video Search(using YouTube API) </h4></b>
 <br>
-<h4>YouTube data API</h4> – lets to search the trending videos with a search keyword. Whenever user gives a keyword then the response results includes the top results related to that keyword.
+<h4>Code for getting the access token by using the server running in express js</h4>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/TwitterFriendList/Task-1b.png"/>
 <br><br>
-Home Page:<br>
-In home page there is a label to enter search keyword of video user is interested in and then click search button. 
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/TwitterFriendList/Task-1c.png"/>
 <br><br>
-<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%202/Documentation/Youtube-1.png"/>
-<br><br>
-Then the keyword information is sent to the YouTube Data API which checks the videos that are related to search keyword using search.list() method and returns the top 10 trending videos.  The response contains the name of the video with the adjusted frame size of the video.
+<h4>Single Page Application that let user to enter the request for fetching the data from the Twitter API</h4>
 <br>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/TwitterFriendList/Task-1a.png"/>
+<br><br>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/TwitterFriendList/Task%201d.png"/>
+<br><br>
+<b><h4>2. Develop an Android Application to enable social Login</h4></b>
 <br>
-<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%202/Documentation/Youtube-2.png"/>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Question%202.PNG"/>
 <br><br>
-Below is the sample response for the search keyword “love” that contains the array of top 10 tending videos with the video links.
+<h4>Below screen shots are related to the tasks that performed to develop the above requirement.</h4>
+<br>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/1.png"/>
 <br><br>
-<img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/Assignments/Assignment%202/Documentation/Youtube-3.png"/>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/2.png"/>
 <br><br>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/3.png"/>
+<br><br>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/4.png"/>
+<br><br>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/5.png"/>
+<br><br>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/6.png"/>
+<br><br>
+<img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/7.png"/>
+
 <h4>Conclusion:</h4>
-As stated the above workflow with certain set of parameters is followed in solving the execution by implementing the core and basic concepts of the web programming.<br><br>
-<a href="https://github.com/Sridevi333/Programming-web-cloud-mobile/tree/master/Assignments/Assignment%202">Source code link</a>
+As stated the above workflow with certain set of parameters is followed in solving the execution by implementing the core and basic concepts of the web programming & mobile programming<br><br>
+<a href="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/tree/master/Assignment/Assignment%203/Source">Source code link</a>
 <br><br>
 <a href="https://youtu.be/WsJozIqWLb8">Video Link</a>
 <br><br>
-<a href="https://github.com/Sridevi333/Programming-web-cloud-mobile/wiki/Lab-Assignment-2">Wiki Link</a>
+<a href="https://github.com/Sridevi333/Programming-web-cloud-mobile/wiki/Lab-Assignment-3/_edit">Wiki Link</a>
