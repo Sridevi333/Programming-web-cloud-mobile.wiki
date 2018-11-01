@@ -59,9 +59,9 @@ And also include the Social login -Facebook
 <h4>Logged and fetched the Username and the profile picture</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/4.png"/>
 <br><br>
-<h4>Access permissions from the facebook:</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/6.png"/>
 <br><br>
+<h4>Access permissions from the facebook:</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/7.png"/>
 
 <h4>Conclusion:</h4>
