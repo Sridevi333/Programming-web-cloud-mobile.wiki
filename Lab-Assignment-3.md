@@ -39,18 +39,27 @@ Below screen shots are related to the tasks that performed to develop the above 
 <br>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Question%202.PNG"/>
 <br><br>
+For this task we have created an android app with the basic login and register functionality
+And also include the Social login -Facebook
+<br>
 <h4>Below screen shots are related to the tasks that performed to develop the above requirement.</h4>
 <br>
+<h4>Login Screen</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/1.png"/>
 <br><br>
+<h4>Register Screen</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/2.png"/>
 <br><br>
+<h4>Facebook Login</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/3.png"/>
 <br><br>
+<h4>Login Activity Via Facebook</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/4.png"/>
 <br><br>
+<h4>Logged and fetched the Username and the profile picture</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/5.png"/>
 <br><br>
+<h4>Access permissions from the facebook:</h4>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/6.png"/>
 <br><br>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Andorid%20App/7.png"/>
