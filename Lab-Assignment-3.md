@@ -59,4 +59,4 @@ As stated the above workflow with certain set of parameters is followed in solvi
 <br><br>
 <a href="https://youtu.be/WsJozIqWLb8">Video Link</a>
 <br><br>
-<a href="https://github.com/Sridevi333/Programming-web-cloud-mobile/wiki/Lab-Assignment-3/_edit">Wiki Link</a>
+<a href="https://github.com/Sridevi333/Programming-web-cloud-mobile/wiki/Lab-Assignment-3">Wiki Link</a>
