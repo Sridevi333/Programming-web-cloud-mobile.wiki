@@ -19,7 +19,7 @@ To code for the 2 questions by implementing the below concepts.<br>
 <img src="https://github.com/PragathiThammaneni/Programming-Web-Cloud-Mobile/blob/master/Assignment/Assignment%203/Documentation/Question%201.PNG"/>
 <br><br>
 <h4>Solution</h4>
-<p>Below is the Single Page developed with the Angular JS ,Express Js .Created the server to listen the client request .Access the token from the Twitter and generated the tokens related to the API from running the express js .Once the server starts listening the request data will be populated through a json object and the object is redirected to the D3 to visualize </p>.<br><br>
+<p>Below is the Single Page developed with the Angular JS ,Express Js .Created the server to listen the client request .Access the token from the Twitter and generated the tokens related to the API from running the express js .Once the server starts listening the request data will be populated through a json object and the object is redirected to the D3 to visualize. </p>
 <p>Below screen shots are related to the tasks that performed to develop the above requirement.</p>
 <br>
 <h4>Code for getting the access token by using the server running in express js</h4>
