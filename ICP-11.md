@@ -10,7 +10,6 @@
 <p>An Android application is built with different activities for accessing the Android hardware components for displaying the current location using geolocation, accessing the camera and storing the media in local device, using microphone to record the audio files and storing the files.
 <br>
 <h4>Screenshots</h4>
-<br>
 <h4>Accessing Camera:</h4>
 <br>
 <img src="https://github.com/Sridevi333/Programming-web-cloud-mobile/blob/master/ICP11/Documentation/camera_activity1.jpeg"/>
